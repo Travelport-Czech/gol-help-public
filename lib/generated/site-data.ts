@@ -628,6 +628,34 @@ export const CATEGORIES = [
         href: "/portal/ndc/faq"
       }
     ]
+  },
+  {
+    icon: "🏨",
+    name: "Hotels",
+    desc: "Hotel content via Yanolja Go Global: setup, payment, vouchers",
+    href: "/portal/hotels",
+    articles: [
+      {
+        title: "How hotels work",
+        href: "/portal/hotels/how-it-works"
+      },
+      {
+        title: "Setup checklist",
+        href: "/portal/hotels/setup-checklist"
+      },
+      {
+        title: "Payment and deposit",
+        href: "/portal/hotels/payment"
+      },
+      {
+        title: "After the booking",
+        href: "/portal/hotels/after-booking"
+      },
+      {
+        title: "FAQ and troubleshooting",
+        href: "/portal/hotels/faq"
+      }
+    ]
   }
 ];
 

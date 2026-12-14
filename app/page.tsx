@@ -31,7 +31,8 @@ const PRODUCTS = [
     emoji: "🏨",
     name: "Hotels",
     desc: "Hotel search, property setup, rate management and booking workflows.",
-    active: false,
+    href: "/portal/hotels/",
+    active: true,
   },
 ];
 

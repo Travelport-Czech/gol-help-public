@@ -596,6 +596,38 @@ export const CATEGORIES = [
         href: "/portal/lcc/faq"
       }
     ]
+  },
+  {
+    icon: "🌐",
+    name: "NDC",
+    desc: "Travelport NDC content: how it works, setup, JSON API, carriers",
+    href: "/portal/ndc",
+    articles: [
+      {
+        title: "How NDC works",
+        href: "/portal/ndc/how-it-works"
+      },
+      {
+        title: "Setup checklist",
+        href: "/portal/ndc/setup-checklist"
+      },
+      {
+        title: "Travelport JSON API credentials",
+        href: "/portal/ndc/json-api"
+      },
+      {
+        title: "NDC and Travelfusion — avoiding duplicates",
+        href: "/portal/ndc/travelfusion-carriers"
+      },
+      {
+        title: "Service fees for NDC",
+        href: "/portal/ndc/service-fees"
+      },
+      {
+        title: "FAQ and troubleshooting",
+        href: "/portal/ndc/faq"
+      }
+    ]
   }
 ];
 

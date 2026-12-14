@@ -24,7 +24,8 @@ const PRODUCTS = [
     emoji: "🌐",
     name: "NDC",
     desc: "NDC offer & order management, airline connectivity and API references.",
-    active: false,
+    href: "/portal/ndc/",
+    active: true,
   },
   {
     emoji: "🏨",

@@ -17,7 +17,8 @@ const PRODUCTS = [
     emoji: "🛫",
     name: "LCC",
     desc: "Low-cost carrier integration, ancillaries and direct connect configuration.",
-    active: false,
+    href: "/portal/lcc/",
+    active: true,
   },
   {
     emoji: "🌐",

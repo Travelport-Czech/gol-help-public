@@ -24,4 +24,4 @@ Once your basic connector is set up, GOL IBE supports additional query optimisat
 | **Parallel queries** | Send parallel requests with carrier preferences alongside the standard search for better results |
 | **MIR** | Machine Interface Record — Travelport tool for generating structured booking data |
 
-See the individual articles for each feature in the Advanced Settings section.
+See the individual articles for each feature in the Advanced Settings section. Low-cost airline content is described in the separate [LCC section](/portal/lcc).

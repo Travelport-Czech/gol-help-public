@@ -556,6 +556,46 @@ export const CATEGORIES = [
         href: "/portal/advanced-settings/airline-commission-fee"
       }
     ]
+  },
+  {
+    icon: "✈️",
+    name: "LCC (Travelfusion)",
+    desc: "Low-cost airlines: how it works, setup, deposit, Ryanair",
+    href: "/portal/lcc",
+    articles: [
+      {
+        title: "How LCC works",
+        href: "/portal/lcc/how-it-works"
+      },
+      {
+        title: "Setup checklist",
+        href: "/portal/lcc/setup-checklist"
+      },
+      {
+        title: "Licence options",
+        href: "/portal/lcc/licence"
+      },
+      {
+        title: "Deposit (wallet)",
+        href: "/portal/lcc/deposit"
+      },
+      {
+        title: "Service fees for LCC",
+        href: "/portal/lcc/service-fees"
+      },
+      {
+        title: "Ryanair and airline approvals",
+        href: "/portal/lcc/ryanair"
+      },
+      {
+        title: "After the booking",
+        href: "/portal/lcc/after-booking"
+      },
+      {
+        title: "FAQ and troubleshooting",
+        href: "/portal/lcc/faq"
+      }
+    ]
   }
 ];
 

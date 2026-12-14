@@ -27,6 +27,8 @@ The list shows the connectors that are currently set for that dealer. You only n
 | Air Ticket TP JSON API | Travelport NDC |
 | Hotels Go Global | Hotel content |
 
+> **Selling low-cost airlines?** See the [LCC section](/portal/lcc) for the full setup checklist.
+
 ## How to change connectors
 
 1. Log into the GOL IBE admin console.
